@@ -1,7 +1,9 @@
 # Hi! I'm Dohyun Kim
 I'm undergraduate in GIST
 
-I'm a developer at [Infoteam](https://github.com/gsainfoteam) and AunionAI. Portfolio: [dohyun06.is-a.dev](https://dohyun06.is-a.dev)
+I'm a developer at [Infoteam](https://github.com/gsainfoteam) and AunionAI.
+
+More information: [dohyun06.com](https://dohyun06.com)
 
 ## Stacks
 #### Languages
